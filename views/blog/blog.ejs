@@ -1,0 +1,120 @@
+
+<%- include('../partials/head', {
+  pageTitle: 'Blog | Keshab Kadal',
+  pageDescription: 'Explore articles about web development, JavaScript, Node.js and technology by Keshab Kadal.'
+}) %>
+
+<%- include('../partials/navbar') %>
+
+<main>
+  <!-- BLOG SECTION -->
+  <section class="section blog-section" id="blog">
+    <div class="container">
+
+      <!-- SECTION HEADING -->
+      <div class="section-heading reveal">
+        <span class="section-label">MY ARTICLES</span>
+
+        <h1>
+          Latest <span class="gradient-text">Blogs</span>
+        </h1>
+
+        <p>
+          Sharing my learning journey, programming knowledge and thoughts
+          about technology.
+        </p>
+      </div>
+
+      <!-- BLOG CARDS -->
+      <div class="blog-grid">
+
+        <!-- BLOG 1 -->
+        <article class="blog-card reveal">
+
+          <div class="blog-image">
+            <img
+              src="/images/web-development.jpg"
+              alt="Web development with HTML CSS and JavaScript"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="blog-content">
+            <span class="blog-category">Web Development</span>
+
+            <h2>Getting Started with Web Development</h2>
+
+            <p>
+              Learn the fundamentals of web development and understand
+              how HTML, CSS and JavaScript work together to create websites.
+            </p>
+
+            <a href="/blog/web-development" class="blog-link">
+              Read More <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- BLOG 2 -->
+        <article class="blog-card reveal">
+
+          <div class="blog-image">
+            <img
+              src="/images/javascript.jpg"
+              alt="JavaScript programming"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="blog-content">
+            <span class="blog-category">Programming</span>
+
+            <h2>Why JavaScript Is Important</h2>
+
+            <p>
+              Discover why JavaScript is one of the most important
+              programming languages for modern web development.
+            </p>
+
+            <a href="/blog/javascript" class="blog-link">
+              Read More <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- BLOG 3 -->
+        <article class="blog-card reveal">
+
+          <div class="blog-image">
+            <img
+              src="/images/nodejs.jpg"
+              alt="Node.js backend development"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="blog-content">
+            <span class="blog-category">Backend Development</span>
+
+            <h2>Introduction to Node.js</h2>
+
+            <p>
+              Explore Node.js and learn how JavaScript can be used
+              to build powerful server-side applications.
+            </p>
+
+            <a href="/blog/nodejs" class="blog-link">
+              Read More <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include('../partials/footer') %>
