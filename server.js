@@ -32,7 +32,7 @@ const contactRoutes = require("./routes/contact");
 
 app.get("/", (req, res) => {
     res.render("index", {
-        pageTitle: "Keshab Kadal | Personal Portfolio"
+        pageTitle: "Keshab Kadal | Web Developer"
     });
 });
 
